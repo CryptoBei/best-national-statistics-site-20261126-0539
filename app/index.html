@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>China in Numbers — National Statistics</title>
+<meta name="description" content="A national statistics site for China: population, economy, trade and provinces, with charts and sourced figures.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">China in Numbers</span>
+    </a>
+    <p class="brand-sub">National statistics, charted</p>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#/" data-route="overview">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/regions" data-route="regions">Provinces</a>
+      <a href="#/trends" data-route="trends">Trends</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" class="page"></main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>Figures are published statistics from the National Bureau of Statistics of China (NBS) and
+    provincial statistics bureaus, each labeled with its year and source. This is an independent
+    summary site, not an official publication.</p>
+    <p class="footer-note">Built as static files: every chart and control runs locally in your browser.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
